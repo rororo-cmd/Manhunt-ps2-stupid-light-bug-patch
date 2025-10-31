@@ -1,0 +1,7 @@
+// Light bug fix
+patch=1,EE,00341f90,word,64050000
+
+// Super Jump
+patch=1,EE,0036F5E8,word,3C0142C8
+patch=1,EE,0036F5EC,word,44810000
+patch=1,EE,0036F5F0,word,46006306

@@ -1,0 +1,2 @@
+// Manhunt light bug fix for AetherSX2
+patch=1,EE,00341f90,word,64050000
